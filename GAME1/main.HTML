@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>遊戲</title>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <dialog id="win-dialog" class="pixel-dialog">
+        <div class="pixel-content">
+            <img src="/img/win.png" alt="勝利" class="win-image">
+            <div class="content-wrapper">
+                <h2>恭喜你！</h2>
+                <p>真沒想到你真的成功了呢! 哈哈哈</p>
+                <button id="restart-btn">是否要重新挑戰</button>
+            </div>
+        </div>
+    </dialog>
+
+    <dialog id="start-dialog" class="pixel-dialog">
+        <div class="pixel-content">
+            <h2>歡迎你冒險者</h2>
+            <p>準備好要探索了嗎 嘿嘿嘿</p>
+            <button id="start-btn">開始遊戲</button>
+        </div>
+    </dialog>
+
+    <div id="hud">
+        <img id="hp-icon" src="../img/heart.png" alt="HP">
+        <span id="hp-display"></span>
+    </div>
+
+    <div id="inventory-container">
+        <strong>道具欄</strong>
+        <div id="inventory-display"></div>
+    </div>
+
+    <div id="game-container">
+        <div id="map"></div>
+        <div id="player"></div>
+    </div>
+
+    <dialog id="battle-dialog">
+        <div class="battle-content">
+            <div class="monster-info">
+                <h2 id="monster-name"></h2>
+                <p>生命值: <span id="monster-hp"></span></p>
+                <p>防禦值: <span id="monster-defense"></span></p>
+            </div>
+
+            <div class="das"></div>
+
+            <div id="battle-inventory-container">
+                <strong>戰鬥道具</strong>
+                <div id="battle-inventory-display" class="inventory-display-battle"></div>
+            </div>
+
+            <div class="battle-actions">
+                <button id="attack-btn">攻擊 (骰 3 顆 D6)</button>
+                <button id="run-btn">逃跑</button>
+            </div>
+
+            <div id="battle-log"></div>
+        </div>
+    </dialog>
+    <script type="module" src="./main.js"></script>
+</body>
+
+</html>
